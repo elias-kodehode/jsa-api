@@ -1,13 +1,35 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script defer src="./src/app.js"></script>
-    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/style.css" />
     <title>Document</title>
-</head>
-<body>
-    
-</body>
+  </head>
+  <body>
+    <label for="country-search-input">
+      <input id="country-search-input" placeholder="country" value="norway" />
+      <button>Search</button>
+    </label>
+    <ul id="year-ul">
+      <!-- auto filled -->
+    </ul>
+
+    <template id="card-template">
+      <li>
+        <div class="card">
+          <h3>Norge - 2026</h3>
+          <ul class="holidays"></ul>
+        </div>
+      </li>
+    </template>
+
+    <template id="holiday-template">
+      <li class="holiday">
+        <p class="card-field" id="holiday-name"></p>
+        <p class="card-field" id="holiday-date"></p>
+      </li>
+    </template>
+  </body>
 </html>
